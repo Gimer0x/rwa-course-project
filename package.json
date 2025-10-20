@@ -1,0 +1,24 @@
+{
+  "name": "rwa-proyect",
+  "version": "1.0.0",
+  "description": "**Foundry is a blazing fast, portable and modular toolkit for Ethereum application development written in Rust.**",
+  "main": "index.js",
+  "directories": {
+    "lib": "lib",
+    "test": "test"
+  },
+  "scripts": {
+    "simulate": "source .env && node ./functions/simulators/alpacaMintSimulator.js",
+    "test": "source .env && node ./functions/simulators/test-function.js",
+    "mint": "source .env && node ./functions/simulators/alpacaMintSimulator.js",
+    "redeem": "source .env && node ./functions/simulators/alpacaRedeemSimulator.js",
+    "uploadSecrets": "node ./functions/uploadSecrets.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@chainlink/functions-toolkit": "^0.3.2",
+    "dotenv": "^17.2.2"
+  }
+}
